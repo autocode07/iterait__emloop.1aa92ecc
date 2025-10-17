@@ -1,0 +1,3 @@
+[submodule "docs/_base"]
+	path = docs/_base
+	url = https://github.com/iterait/sphinx-docs.git
