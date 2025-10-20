@@ -255,9 +255,6 @@ class StreamWrapper:
             # something is in the buffer; get it
             if not self.empty():
                 return self._dequeue_batch()
-            # the buffer is empty; allow buffering and wait
-            with self.allow_buffering:
-                return self._dequeue_batch()
 
         # get the next batch and measure the read time if requested
         def get_batch_maybe_profile(event_name):
